@@ -12,4 +12,3 @@ Releasing Pine is configured with git flow, scripts and great project [Github ch
 7. `git push origin develop`
 8. `git push origin master`
 9. `git push origin --tags`
-10. `./gradlew bintrayUpload`
